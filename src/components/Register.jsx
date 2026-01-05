@@ -1,9 +1,12 @@
 import React, { useState } from 'react'
+import { useNavigate } from 'react-router-dom';
 
 const Register = () => {
    const [isAgency, setIsAgency] = useState(true);
+
+    const navigate =useNavigate()
   return (
-    <div className="flex min-h-screen items-center justify-center bg-[#f7f8f9] p-4">
+    <div className="flex items-center justify-center bg-[#f7f8f9] p-4">
       <div className="w-full max-w-sm rounded-xl bg-white shadow-sm border border-gray-200 overflow-hidden flex flex-col min-h-[600px]">
         {/* Content area */}
         <div className="px-6 pt-8 flex-1">
@@ -26,7 +29,7 @@ const Register = () => {
               </label>
               <input
                 type="text"
-                defaultValue="Marry Doe"
+                defaultValue="Dev Singh"
                 className="w-full px-4 py-3 border border-gray-300 rounded-md text-sm text-gray-700 focus:outline-none focus:border-[#6c5ce7]"
               />
             </div>
@@ -38,7 +41,7 @@ const Register = () => {
               </label>
               <input
                 type="tel"
-                defaultValue="Marry Doe"
+                defaultValue="6200481457"
                 className="w-full px-4 py-3 border border-gray-300 rounded-md text-sm text-gray-700 focus:outline-none focus:border-[#6c5ce7]"
               />
             </div>
@@ -50,7 +53,7 @@ const Register = () => {
               </label>
               <input
                 type="email"
-                defaultValue="Marry Doe"
+                defaultValue="iamdevsingh123@gmail.com"
                 className="w-full px-4 py-3 border border-gray-300 rounded-md text-sm text-gray-700 focus:outline-none focus:border-[#6c5ce7]"
               />
             </div>
@@ -62,7 +65,7 @@ const Register = () => {
               </label>
               <input
                 type="password"
-                defaultValue="Marry Doe"
+                defaultValue="Educase India"
                 className="w-full px-4 py-3 border border-gray-300 rounded-md text-sm text-gray-700 focus:outline-none focus:border-[#6c5ce7]"
               />
             </div>
@@ -74,7 +77,7 @@ const Register = () => {
               </label>
               <input
                 type="text"
-                defaultValue="Marry Doe"
+                defaultValue="Educase India"
                 className="w-full px-4 py-3 border border-gray-300 rounded-md text-sm text-gray-700 focus:outline-none focus:border-[#6c5ce7]"
               />
             </div>
@@ -118,7 +121,9 @@ const Register = () => {
 
         {/* Create Account Button - Fixed at bottom */}
         <div className="px-6 pb-6 mt-auto">
-          <button className="w-full py-3 px-4 rounded-md bg-[#6c5ce7] text-white font-medium hover:bg-[#5b4cdb] transition-colors">
+          <button className="w-full py-3 px-4 rounded-md bg-[#6c5ce7] text-white font-medium hover:bg-[#5b4cdb] transition-colors"
+          onClick={()=>navigate("/user-account-setting")}
+          >
             Create Account
           </button>
         </div>

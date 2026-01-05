@@ -1,8 +1,10 @@
 import React from 'react'
+import { useNavigate } from 'react-router-dom'
 
 const Login = () => {
+  const navigate =useNavigate()
   return (
-    <div className="flex min-h-screen items-center justify-center bg-[#f7f8f9] p-4">
+    <div className="flex items-center justify-center bg-[#f7f8f9] p-4">
       <div className="w-full max-w-sm rounded-xl bg-white shadow-sm border border-gray-200 overflow-hidden min-h-[500px]">
         {/* Content area */}
         <div className="px-6 pt-8">
@@ -44,7 +46,9 @@ const Login = () => {
             </div>
 
             {/* Login Button */}
-            <button className="w-full py-3 px-4 rounded-md bg-[#cbcbcb] text-white font-medium cursor-pointer">
+            <button className="w-full py-3 px-4 rounded-md bg-[#cbcbcb] text-white font-medium cursor-pointer"
+            onClick={()=>navigate("/user-account-setting")}
+            >
               Login
             </button>
           </div>
