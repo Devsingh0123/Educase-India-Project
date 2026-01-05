@@ -14,14 +14,8 @@ const Pagination = () => {
 
   let userPath = location.pathname
   let pathIndex =routes.indexOf(userPath);
-  console.log(pathIndex);
   
   
-  // setPage(PathIndex +=1)
-  
-  
-  
-
 
 
   const onNextClick = () => {
@@ -34,9 +28,7 @@ const Pagination = () => {
 
     let prevPath = routes[pathIndex -=1]
     navigate(prevPath)
-
-   
-  };
+  }; 
 
   return (
     <div className="flex items-center justify-center gap-4 text-gray-600">

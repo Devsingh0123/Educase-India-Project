@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom'
 const Login = () => {
   const navigate =useNavigate()
   return (
-    <div className="flex items-center justify-center bg-[#f7f8f9] p-4">
+    <form className="flex items-center justify-center bg-[#f7f8f9] p-4">
       <div className="w-full max-w-sm rounded-xl bg-white shadow-sm border border-gray-200 overflow-hidden min-h-[500px]">
         {/* Content area */}
         <div className="px-6 pt-8">
@@ -54,7 +54,7 @@ const Login = () => {
           </div>
         </div>
       </div>
-    </div>
+    </form>
   )
 }
 
