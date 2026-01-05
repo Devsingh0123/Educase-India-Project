@@ -1,4 +1,6 @@
 import React, { useState } from "react";
+import { FaChevronLeft, FaHome } from "react-icons/fa";
+import { FaChevronRight } from "react-icons/fa6";
 import { useLocation, useNavigate } from "react-router-dom";
 
 const Pagination = () => {
@@ -23,11 +25,26 @@ const Pagination = () => {
   };
 
   return (
-    <div className="flex gap-2">
-      <div>
-        <button onClick={() => navigate("/")}>🏠</button>
-      </div>
-      <div className="flex items-center gap-2 ">
+    <div className="flex items-center gap-4 text-gray-600">
+
+       <FaHome
+        className="text-lg cursor-pointer"
+        onClick={() => navigate("/")}
+
+      />
+
+       <FaChevronLeft
+        className="cursor-pointer"
+        onClick={onPreviousClick}
+      />
+
+      <span>{page} of {routes.length}</span>
+      <FaChevronRight
+        className="cursor-pointer"
+        onClick={onNextClick}
+      />
+      
+      {/* <div className="flex items-center gap-2 ">
         <button onClick={onPreviousClick} className="px-2 py-1 bg-amber-300 rounded-md">
           {"<"}
         </button>
@@ -35,7 +52,7 @@ const Pagination = () => {
         <button onClick={onNextClick} className="px-2 py-1 bg-gray-700 rounded-md">
           {">"}
         </button>
-      </div>
+      </div> */}
     </div>
   );
 };
